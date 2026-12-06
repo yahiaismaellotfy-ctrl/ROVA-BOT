@@ -1,2 +1,1 @@
-# ROVA-BOT
-ROVA WhatsApp Bot — SMART • FAST • POWERFUL
+# WhatsApp engine\n\nNot connected yet. The next stage adds QR/pairing, per-user isolated sessions, persistence, reconnect handling and message routing. Do not claim pairing is active until implemented and tested.\n
